@@ -1,0 +1,13 @@
+{
+  "name": "tstack",
+  "owner": { "name": "Kamo2323" },
+  "plugins": [
+    {
+      "name": "tstack",
+      "source": "./",
+      "description": "Theo's agent skills, packaged as a plugin. Upstream: github.com/t3dotgg/tstack.",
+      "author": { "name": "Theo (t3dotgg)" },
+      "category": "development"
+    }
+  ]
+}
